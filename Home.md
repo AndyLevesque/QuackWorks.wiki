@@ -9,6 +9,15 @@ Andy Levesque
 
 # Available Customizers
 ## Item Holder
+Mount and store any rectangular items. Enter the dimensions of the item you wish to hold. 
+Customizations include: 
+* Add/Remove Cutouts on left, right, front, and bottom
+* Cord cutout on bottom to mount and remove without unplugging cord
+
+*Default Item Holder*  
+<img src="https://github.com/user-attachments/assets/a340e267-e47e-4068-b37d-5b38c5ef7764" alt="drawing" height="200">
+<img src="https://github.com/user-attachments/assets/88baec45-a1b5-4936-a975-78a259abe45c" alt="drawing" height="200">
+
 ## Standard Bin
 ## Standard Shelf
 ## Gridfinity Shelf
