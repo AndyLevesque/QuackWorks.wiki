@@ -20,10 +20,15 @@ Customizations include:
 * Cord cutout on bottom to mount and remove without unplugging cord
 
 *Default Item Holder*  
-<img src="https://github.com/user-attachments/assets/a340e267-e47e-4068-b37d-5b38c5ef7764" alt="drawing" height="200">
-<img src="https://github.com/user-attachments/assets/88baec45-a1b5-4936-a975-78a259abe45c" alt="drawing" height="200">
+<img src="https://github.com/user-attachments/assets/a340e267-e47e-4068-b37d-5b38c5ef7764" alt="Standard Item Holder Front" height="200">
+<img src="https://github.com/user-attachments/assets/88baec45-a1b5-4936-a975-78a259abe45c" alt="Standard Item Holder Back" height="200">
 
 ## Standard Bin
+A standard bin with 4 solid walls. Enter the internal dimensions of the bin. 
+*Default Bin*  
+<img src="https://github.com/user-attachments/assets/39258d8e-12d1-4e85-bbc6-a4c0a0e1af54" alt="Standard Bin Front" height="200">
+<img src="https://github.com/user-attachments/assets/e3fc6596-6d1d-4510-833f-f71ce41e0c40" alt="Standard Bin Back" height="200">
+
 ## Standard Shelf
 ## Gridfinity Shelf
 ## Standard Hook
