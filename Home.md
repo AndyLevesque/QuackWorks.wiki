@@ -1,11 +1,16 @@
 Welcome to the MultiConnectOpenSCAD wiki!
 
+## About
 This project is about making 3D printed organization accessible, functional, and customizable. With tens of thousands of organization parts online, even if you can find the part you want, rarely will it have the mounting option you prefer. If you cannot find the part you want, your options become much more limited to learning CAD or finding and waiting for someone to design the part for you. Here comes this project - get the exact organization part you need in minutes without needing to know CAD. 
 
 Spend more time printing and organizing and less time designing. 
 
 Happy printing, 
 Andy Levesque
+
+## Mounting  
+
+At this time, all mounting uses the incredibly versatile [**Multiconnect** mount by @DavidD on Printables](https://www.printables.com/model/716558-multiconnect-generic-connector-for-your-board). While the most popular Multiconnect mount is on **Multiboard**, other Multiconnect mount options include **Honeycomb Storage Wall (HSW)** and **direct mount** to the wall via screws.
 
 # Available Customizers
 ## Item Holder
