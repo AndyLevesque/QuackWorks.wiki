@@ -1,5 +1,8 @@
 Welcome to the MultiConnectOpenSCAD wiki!
 
+## Access
+The easiest way to use this part generator is on my [MakerWorld Part Generator Page](https://makerworld.com/en/models/582260). This fully web-based and does not require any downloads. Alternatively you may install OpenSCAD, download these .scad files, and load them into OpenSCAD. 
+
 ## About
 This project is about making 3D printed organization _**accessible**_, _**functional**_, and _**customizable**_. With tens of thousands of organization parts online, even if you can find the part you want, rarely will it have the mounting option you prefer. If you cannot find the part you want, your options become much more limited to learning CAD or finding and waiting for someone to design the part for you. Here comes this project - get the exact organization part you need in minutes without needing to know CAD. 
 
